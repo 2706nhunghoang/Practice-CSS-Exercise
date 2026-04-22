@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar__logo">TECH_LOGIC</div>
+      <button class="navbar__btn-signin">Sign In</button>
+    </header>
+
+    <div class="modal ">
+      <div class="modal__overlay"></div>
+
+      <div class="modal__content">
+        <button class="modal__close-btn">&times;</button>
+        <h3 class="modal__title">Đăng nhập</h3>
+
+        <form class="modal__form">
+          <input
+            type="email"
+            class="modal__input"
+            placeholder="Email của bạn"
+          />
+          <input type="password" class="modal__input" placeholder="Mật khẩu" />
+          <button type="submit" class="modal__submit-btn">
+            Đăng nhập ngay
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

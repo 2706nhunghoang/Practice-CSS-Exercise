@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+:root {
+    --card-bg: #fff;
+    --header-color: #385746;
+    --header-hover-color: #29b9a3ab;
+    --text-main-color: #000000;
+    --text-sub-color: #544a4a;
+    --transition-speed: 0.5s;
+}
+
+.profile-card {
+    position: relative;
+    margin: 40px auto;
+    width: 350px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 1);
+}
+
+.profile-card__header-cover{
+    width: 100%;
+    height: 150px;
+    background-color: var(--header-color);
+    transition: var(--transition-speed);
+}
+
+.profile-card__content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-card__avatar-wrapper{
+    border: 5px solid var(--card-bg);
+    border-radius: 50%;
+    overflow: hidden;
+    aspect-ratio: 1/1;
+    height: 100px;
+    transition: var(--transition-speed);
+    margin: -70px auto 0;
+}
+.profile-card__avatar{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-card__name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: uppercase;
+    color: var(--text-main-color);
+}
+
+.profile-card__bio {
+    color: var(--text-sub-color);
+    text-align: center;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.profile-card__btn-follow {
+    width: 100%;
+    height: 30px;
+    background-color: var(--header-color);
+    color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: var(--transition-speed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.profile-card__btn-follow::before {
+    content: "+";
+}
+
+.profile-card:hover{
+    .profile-card__header-cover{
+        background-color: var(--header-hover-color);
+    }
+    .profile-card__avatar-wrapper{
+        transform: scale(1.1);
+    }
+    .profile-card__btn-follow{
+        background-color: var(--header-hover-color);
+    }
+}
